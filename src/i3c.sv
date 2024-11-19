@@ -1039,7 +1039,7 @@ module i3c
     // See the TODO `in src/ctrl/flow_active.sv`
     //xcontroller.xcontroller_active.flow_fsm.resp_queue_wvalid_o = 0;
     xcontroller.xcontroller_active.flow_fsm.ibi_queue_wvalid_o = 0;
-    xcontroller.ibi_queue_wready_i = 0;  // Signal is defined implictly
+    //xcontroller.ibi_queue_wready_i = 0;  // Signal is defined implictly
 
     xcontroller.xcontroller_active.flow_fsm.err.err_0 = 0;
     xcontroller.xcontroller_active.flow_fsm.irq.irq_0 = 0;
